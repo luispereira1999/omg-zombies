@@ -1,80 +1,89 @@
-# OMG ZOMBIES
-Jogo 2D do tipo plataforma alusivo ao tema apocalíptico de propagação de virus "Zombie".
+<p align="center">
+  <a href="https://luispereiralabs.com/projetos/omg-zombies.html"><img src="https://luispereiralabs.com/assets/omg-zombies/page-cover.webp" alt="Capa do projeto OMG Zombies" width="100%"></a>
+</p>
 
-<img width="150" height="150" src="OMG Zombies/Content/Logos/logomenu.png">
+<h1 align="center">OMG Zombies</h1>
 
+<p align="center">Ei! O que se passa? Acordei estranho...</p>
 
-## Instalação
-Para colocar o projeto a funcionar localmente em uma máquina basta:
-1. Clonar o repositório ```git clone https://github.com/luispereira1999/omg-zombies.git```.
-2. Utilizar o Visual Studio 2019 com a extensão do MonoGame instalada (para mais informações consulte: [MonoGame](https://www.monogame.net)).
+<p align="center">
+  <a href="https://slimchi.itch.io/omg-zombies"><img src="https://img.shields.io/badge/Descarregar_no_itch.io-b31ccf?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Descarregar no itch.io"></a>
+  <a href="https://luispereiralabs.com/projetos/omg-zombies.html"><img src="https://img.shields.io/badge/Ver_no_portfolio-392358?style=for-the-badge" alt="Ver no portfolio"></a>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/MonoGame-392358?logo=monogame&logoColor=03e9f4" alt="MonoGame">
+  <img src="https://img.shields.io/badge/C%23-392358" alt="C#">
+</p>
 
-## Desenvolvimento
-Tudo sobre, como pode desenvolver algo.
+## Sobre o projeto
 
-### Estrutura
-As pastas e ficheiros que são utilizados no desenvolvimento do projeto estão estruturados da seguinte maneira:
+Um vírus zombie escapou de um laboratório e espalhou-se muito depressa. Felizmente, há uma cura: precisas de 3 doses para te salvares.
 
-OMG Zombies/\
-├── Content/\
-│     ├── Content.mgcb\
-├── Scripts/\
-│     ├── Effects\
-│     ├── Managers\
-│     ├── Scenes\
-│     ├── Sprites\
-│     ├── UI\
-│     ├── Utils\
-├── Game1.cs\
+OMG Zombies é um jogo de plataformas 2D com 3 níveis. Apanhas as poções da cura enquanto foges dos zombies, sempre contra o relógio.
+
+| Ano | 2022 |
+| :-- | :-- |
+| **Plataforma** | Windows |
+| **Contexto** | Projeto universitário de Técnicas de Desenvolvimento de Videojogos, Licenciatura em Engenharia em Desenvolvimento de Jogos Digitais, Instituto Politécnico do Cávado e do Ave |
+| **Equipa** | Ademar Valente, Luís Pereira |
+
+## Imagens
+
+<p align="center">
+  <img src="https://luispereiralabs.com/assets/omg-zombies/1.webp" alt="Início da história" width="49%">
+  <img src="https://luispereiralabs.com/assets/omg-zombies/2.webp" alt="Nível 1" width="49%">
+  <img src="https://luispereiralabs.com/assets/omg-zombies/3.webp" alt="Nível 2" width="49%">
+  <img src="https://luispereiralabs.com/assets/omg-zombies/4.webp" alt="Nível 3" width="49%">
+</p>
+
+## Como jogar
+
+1. Recolhe as poções da cura.
+2. Foge dos zombies.
+3. Chega ao abrigo antes de o tempo acabar.
+
+| Ação | Tecla |
+| :-- | :-- |
+| Andar | <kbd>A</kbd> <kbd>D</kbd> ou setas |
+| Saltar | <kbd>W</kbd> ou <kbd>Espaço</kbd> |
+| Avançar na história | <kbd>Espaço</kbd> |
+
+## Como executar
+
+Precisas do [Visual Studio](https://visualstudio.microsoft.com) 2019 ou superior, com a extensão do [MonoGame](https://docs.monogame.net) e o .NET Core 3.1.
+
+1. Clona o repositório:
+
+   ```sh
+   git clone https://github.com/luispereira1999/omg-zombies.git
+   ```
+
+2. Abre `OMG Zombies.sln` no Visual Studio.
+3. Executa o projeto.
+
+## Estrutura
+
+```
 OMG Zombies.sln
+OMG Zombies/
+├── Content/          imagens, sons, letras e níveis
+├── Scripts/
+│   ├── Effects/      animações
+│   ├── Managers/     níveis, mapa, câmara e teclado
+│   ├── Scenes/       menu, história, jogo e créditos
+│   ├── Sprites/      jogador, zombies, poções e blocos
+│   ├── UI/           botões, imagens, textos e janelas
+│   └── Utils/        funções auxiliares
+└── Game1.cs          entrada do jogo
+```
 
+## Regras do código
 
-### Diretivas
-Orientações e normas para o desenvolvimento do projeto:
-
-**Linguagem C#**
-- todo o código deve ser sintaticamente válido e estar corretamente indentado e documentado.
-- todo o código deve ser escrito em inglês, apenas comentários podem ser escritos em português.
-- os nomes das variáveis devem utilizar camel case.
-- todas as funcionalidades introduzidas devem ser testadas.
-
-**Ficheiros de código**
-- devem conter uma descrição no início do ficheiro.
-
-
-## Documentação
-Para criar a documentação do código é feita para classes e funções, escreva no início de cada uma a sua descrição.\
-
-
-## Contribuições
-Qualquer contribuição é sempre bem-vinda e agradecida (desde reportar erros até adicionar novas funcionalidades).\
-Para contribuir em desenvolvimento, ler por favor as diretivas estabelecidas para o desenvolvimento do mesmo descritas acima para que outros desenvolvedores possam seguir o mesmo padrão.
-
-
-## Criadores
-- Ademar Valente
-- Luís Pereira
-
+- O código escreve-se em inglês, com variáveis em *camel case*. Os comentários são em português.
+- Cada ficheiro, classe e função começa com uma descrição.
+- Todas as funcionalidades novas têm de ser testadas.
 
 ## Licença
-Ao contribuir para este projeto, concorda com as políticas da licença MIT.
 
-
-## Mais informações
-Mais informações sobre a construção do projeto.
-
-### Decisões tomadas
-O objetivo ao qual os dois elementos do grupo se propuseram desde o início foi sempre o de criar um Jogo de Plataformas. No decorrer da criação do mesmo foram sendo desenhadas decisões tendo por base a pesquisa e aquisição de conhecimentos teóricos em MonoGame.
-
-Desta forma, foi escolhido jogo de recolha de objetos, com fuga aos inimigos que foram sendo colocados no mapa de jogo. Optamos por não realizar um jogo demasiado complexo, abolindo a implementação de ideias como:
-- Colocar um fundo do tipo "parallax scrolling";
-- Número mínimo de objetos a recolher por cada nível;
-- Criação de projeteis para destruir os inimigos.
-
-
-### Instruções de jogo
-- Recolhe as poções de cura;
-- Evita os Zombies sem retorno;
-- Chega à linha de abrigo antes do fim do tempo;
-- Diverte-te a salvar a vida deste aluno do IPCA antes que o EDJD22 o domine completamente!
+Código disponível com a licença [MIT](LICENSE).
